@@ -107,9 +107,15 @@ ETC Shop E-commerce	E-commerce application project
   <img width="95%" src="https://streak-stats.demolab.com/?user=ashik0019&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p><p align="center">
   <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashik0019&theme=tokyonight" alt="GitHub Activity" />
-</p>🏆 GitHub Achievements
+<h2 align="center">🏆 GitHub Achievements</h2>
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ashik0019&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=ashik0019&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1"
+    alt="GitHub Trophies"
+    width="100%"
+  />
+</p>
 </p>🌱 Beyond Coding
 - 💡 Exploring new technologies and software architecture.
 - 🤖 Experimenting with AI, machine learning, and computer vision.
